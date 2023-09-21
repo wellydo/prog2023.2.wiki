@@ -1,0 +1,1 @@
+Atividade realizada simulando um programa para atender aos objetivos de aprendizagem da aula 4, de acordo com uma simulação de experimento de habituação animal + aproximações sucessivas.
